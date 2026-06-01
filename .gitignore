@@ -1,0 +1,45 @@
+# ========== 环境变量 & 密钥 ==========
+.env
+
+# ========== Python ==========
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ========== 虚拟环境 ==========
+venv/
+.venv/
+env/
+
+# ========== ChromaDB 本地持久化（向量库） ==========
+vector_db/
+*.sqlite3
+
+# ========== 大体积 PDF 教材 & 上传文件 ==========
+data/books/
+data/uploads/
+
+# ========== 模型权重缓存 ==========
+models/
+.cache/
+*.bin
+*.safetensors
+*.pth
+*.pt
+
+# ========== IDE ==========
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ========== OS ==========
+.DS_Store
+Thumbs.db
+
+# ========== 日志 & 杂项 ==========
+*.log
+.trae/
